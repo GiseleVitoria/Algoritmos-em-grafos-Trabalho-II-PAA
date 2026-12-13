@@ -2,7 +2,7 @@
 
 ## 📌 Sobre o Projeto
 
-Projeto acadêmico desenvolvido na disciplina de Projeto e Análise de Algoritmos (PAA), do curso de Ciência da Computação da Universidade Estadual do Oeste do Paraná (UNIOESTE).
+Projeto acadêmico desenvolvido na disciplina de Projeto e Análise de Algoritmos (PAA).
 
 O projeto consiste no desenvolvimento de um programa em Java para implementação, processamento e visualização de algoritmos em grafos orientados e não orientados.
 
